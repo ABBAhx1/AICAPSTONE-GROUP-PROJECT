@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+pyjwt
+pillow
+opencv-python-headless
+pytesseract
+textract        # optional; code falls back to pytesseract (same Tesseract engine)
+scikit-learn
+pandas
+psycopg[binary]  # only if you port PMSApi to PostgreSQL
